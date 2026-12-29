@@ -4,7 +4,7 @@ Paket data terbuka per petak 1 x 1 derajat untuk analisis hidrologi di Indonesia
 
 | Folder | Isi | Format |
 |---|---|---|
-| `dem/` | Elevasi, 1 detik busur | GeoTIFF int16, satuan 0,1 m, nodata -32768 |
+| `dem/` | Elevasi, 1 detik busur | GeoTIFF int16 (int32 untuk petak yang puncaknya di atas 3.270 m), satuan 0,1 m, nodata -32768 |
 | `lahan/` | Tutupan lahan 2021, 0,9 detik busur | GeoTIFF uint8, kode kelas ESA WorldCover |
 | `tanah/` | Pasir (pita 1) dan liat (pita 2), rata-rata tertimbang 0-100 cm, 0,0025 derajat | GeoTIFF int16, satuan 0,1%, nodata -1 |
 | `hujan/` | Hujan harian 2001-2025 (UTC), 10 x 10 sel 0,1 derajat | LZMA (.xz), uint16 satuan 0,01 mm, kosong 65535 |
